@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:firebase_database/firebase_database.dart';
-import 'start.dart'; // 🔹 Your next page
+import 'Start.dart'; // Keep the filename casing consistent on case-sensitive web build hosts
 import 'music.dart';
 
 class HomePage extends StatefulWidget {
